@@ -1,0 +1,1332 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1781199257.271][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1781199258.234][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"149.0.7827.53\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"149.0.7827.55 (3188f8a607ae7e067593be8aab7f02d2451fec07-refs/branch-heads/7827@{#1982})\",\n         \"userDataDir\": \"C:\\\\Users\\\\ACER\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir14304_1884245910\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:61509\"\n      },\n      \"goog:processID\": 18712,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"7c169ddd1b2f76729a5611ddb07e61ca\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199259.011][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1781199259.050][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE MaximizeWindow {\n   \"height\": 832,\n   \"width\": 1552,\n   \"x\": -7,\n   \"y\": -7\n}\n"
+        },
+        {
+            "COMMAND": "[1781199259.094][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1781199261.187][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1781199261.200][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1781199261.268][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetUrl \"https://www.flipkart.com/\"\n"
+        },
+        {
+            "COMMAND": "[1781199261.292][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[text()='Get access to your Orders, Wishlist and Recommendations']/preceding-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199261.351][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//p[text()='Get access to your Orders, Wishlist and Recommendations']/preceding-sibling::span\"}\n  (Session info: chrome=149.0.7827.53)\n"
+        },
+        {
+            "COMMAND": "[1781199261.892][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//p[text()='Get access to your Orders, Wishlist and Recommendations']/preceding-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199261.927][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.80\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199262.010][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"span[role='button']\"\n}\n",
+            "RESPONSE": "[1781199262.024][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.81\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199262.046][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.81\"\n}\n",
+            "RESPONSE": "[1781199262.057][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199262.060][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.81\"\n}\n",
+            "RESPONSE": "[1781199262.143][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199262.149][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//input[@title='Search for Products, Brands and More']\"\n}\n",
+            "RESPONSE": "[1781199262.201][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.71\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199262.275][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.71\"\n}\n",
+            "RESPONSE": "[1781199262.302][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199262.305][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.71\"\n}\n",
+            "RESPONSE": "[1781199262.387][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199262.392][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND TypeElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.71\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1781199262.541][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1781199262.553][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//input[@value='Washing Machine']\"\n}\n",
+            "RESPONSE": "[1781199262.593][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.71\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199262.644][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//button[@title='Search for Products, Brands and More']\"\n}\n",
+            "RESPONSE": "[1781199262.677][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.129\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199262.712][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.129\"\n}\n",
+            "RESPONSE": "[1781199262.726][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199262.738][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.B98BA1F6E8CFCBC143622A7D70E930FD.e.129\"\n}\n",
+            "RESPONSE": "[1781199264.847][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199264.851][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(text(),'Showing')]/span[text()='Washing Machine']\"\n}\n",
+            "RESPONSE": "[1781199264.906][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.413\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199264.923][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[text()='Popularity']\"\n}\n",
+            "RESPONSE": "[1781199264.935][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.414\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199264.950][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.414\"\n}\n",
+            "RESPONSE": "[1781199264.956][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199264.962][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.414\"\n}\n",
+            "RESPONSE": "[1781199265.105][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199265.118][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[text()='Popularity']\"\n}\n",
+            "RESPONSE": "[1781199265.136][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.414\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199265.687][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[text()='Popularity']\"\n}\n",
+            "RESPONSE": "[1781199265.719][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.414\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199265.750][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \"span[id^='productRating_']\"\n}\n",
+            "RESPONSE": "[1781199265.773][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.456\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.457\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.458\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.459\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.460\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.461\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.462\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.463\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.464\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.465\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.466\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.467\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.468\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.469\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.470\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.471\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.472\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.473\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.474\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1781199265.788][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.456\"\n}\n",
+            "RESPONSE": "[1781199265.820][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1781199265.832][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.457\"\n}\n",
+            "RESPONSE": "[1781199265.876][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199265.885][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.458\"\n}\n",
+            "RESPONSE": "[1781199265.920][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.5\"\n"
+        },
+        {
+            "COMMAND": "[1781199265.927][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.459\"\n}\n",
+            "RESPONSE": "[1781199265.941][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199265.950][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.460\"\n}\n",
+            "RESPONSE": "[1781199265.968][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199265.976][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.461\"\n}\n",
+            "RESPONSE": "[1781199266.000][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.005][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.462\"\n}\n",
+            "RESPONSE": "[1781199266.034][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.042][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.463\"\n}\n",
+            "RESPONSE": "[1781199266.154][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.159][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.464\"\n}\n",
+            "RESPONSE": "[1781199266.194][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.202][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.465\"\n}\n",
+            "RESPONSE": "[1781199266.234][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.237][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.466\"\n}\n",
+            "RESPONSE": "[1781199266.255][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.4\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.260][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.467\"\n}\n",
+            "RESPONSE": "[1781199266.274][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.1\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.280][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.468\"\n}\n",
+            "RESPONSE": "[1781199266.289][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"3.9\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.293][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.468\"\n}\n",
+            "RESPONSE": "[1781199266.301][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"3.9\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.304][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.469\"\n}\n",
+            "RESPONSE": "[1781199266.315][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.318][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.470\"\n}\n",
+            "RESPONSE": "[1781199266.327][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.329][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.471\"\n}\n",
+            "RESPONSE": "[1781199266.336][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.338][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.472\"\n}\n",
+            "RESPONSE": "[1781199266.345][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.4\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.348][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.473\"\n}\n",
+            "RESPONSE": "[1781199266.356][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.359][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.474\"\n}\n",
+            "RESPONSE": "[1781199266.367][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.2\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.369][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.475\"\n}\n",
+            "RESPONSE": "[1781199266.378][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.1\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.381][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.476\"\n}\n",
+            "RESPONSE": "[1781199266.387][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.3\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.389][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.477\"\n}\n",
+            "RESPONSE": "[1781199266.398][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.4\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.401][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.478\"\n}\n",
+            "RESPONSE": "[1781199266.410][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.1\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.413][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.FEE5B1A894C803CAAD7AD944292061F3.e.479\"\n}\n",
+            "RESPONSE": "[1781199266.419][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4.4\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.427][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND Screenshot {\n}\n",
+            "RESPONSE": "[1781199266.596][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE Screenshot \"iVBORw0KGgoAAAANSUhEUgAAB4AAAANKCAIAAADk/MRQAAAQAElEQVR4nOzdC1wU1eIH8LPLwqLoIio+IVJIE3yiaVgpZoqZYpaRZfQwepj2z/JWxq28VpesruUtjUqzB9mDvJlYJpqKZuATn+AjUAk0FQldBVlY2P9vZpZlWZZlefni9/342J2dnZ2dOTNz5jdnz...\"\n"
+        },
+        {
+            "COMMAND": "[1781199266.641][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1781199268.292][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1781199268.296][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1781199268.360][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetUrl \"https://www.flipkart.com/\"\n"
+        },
+        {
+            "COMMAND": "[1781199268.365][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//input[@title='Search for Products, Brands and More']\"\n}\n",
+            "RESPONSE": "[1781199268.397][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.557\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199268.444][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.557\"\n}\n",
+            "RESPONSE": "[1781199268.488][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199268.494][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.557\"\n}\n",
+            "RESPONSE": "[1781199268.864][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199268.866][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND TypeElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.557\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1781199268.915][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1781199268.918][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//input[@value='iPhone']\"\n}\n",
+            "RESPONSE": "[1781199268.930][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.557\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199268.945][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//button[@title='Search for Products, Brands and More']\"\n}\n",
+            "RESPONSE": "[1781199268.964][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.563\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199269.001][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.563\"\n}\n",
+            "RESPONSE": "[1781199269.051][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199269.056][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.C8C939589B65FC645D66E4AD42382407.e.563\"\n}\n",
+            "RESPONSE": "[1781199270.509][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199270.513][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(text(),'Showing')]/span[text()='iPhone']\"\n}\n",
+            "RESPONSE": "[1781199270.532][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.864\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199270.550][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@href, 'apple')]\"\n}\n",
+            "RESPONSE": "[1781199270.564][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.865\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.866\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.867\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.868\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.869\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.870\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.871\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.872\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.873\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.874\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.875\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.876\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.877\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.878\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.879\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.880\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.881\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.882\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.883\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.569][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.865\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.581][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.894\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.584][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.894\"\n}\n",
+            "RESPONSE": "[1781199270.592][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.595][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.866\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.601][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.895\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.604][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.895\"\n}\n",
+            "RESPONSE": "[1781199270.611][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.613][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.867\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.621][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.896\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.624][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.896\"\n}\n",
+            "RESPONSE": "[1781199270.630][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.632][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.868\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.641][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.897\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.643][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.897\"\n}\n",
+            "RESPONSE": "[1781199270.649][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"5% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.652][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.869\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.661][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.898\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.663][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.898\"\n}\n",
+            "RESPONSE": "[1781199270.670][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.674][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.870\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.680][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.682][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.871\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.690][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.899\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.692][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.899\"\n}\n",
+            "RESPONSE": "[1781199270.698][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.700][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.872\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.709][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.900\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.712][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.900\"\n}\n",
+            "RESPONSE": "[1781199270.717][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.720][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.873\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.727][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.901\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.729][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.901\"\n}\n",
+            "RESPONSE": "[1781199270.735][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.738][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.874\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.746][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.902\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.748][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.902\"\n}\n",
+            "RESPONSE": "[1781199270.756][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.759][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.875\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.766][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.903\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.768][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.903\"\n}\n",
+            "RESPONSE": "[1781199270.775][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.777][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.876\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.784][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.904\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.786][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.904\"\n}\n",
+            "RESPONSE": "[1781199270.794][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.797][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.877\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.804][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.905\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.806][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.905\"\n}\n",
+            "RESPONSE": "[1781199270.814][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.816][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.878\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.822][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.906\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.824][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.906\"\n}\n",
+            "RESPONSE": "[1781199270.830][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.832][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.879\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.845][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.907\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.852][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.907\"\n}\n",
+            "RESPONSE": "[1781199270.863][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.865][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.880\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.872][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.874][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.881\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.880][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.908\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.883][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.908\"\n}\n",
+            "RESPONSE": "[1781199270.891][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.893][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.882\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.900][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.903][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.883\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.910][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.912][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.884\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.918][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.909\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.920][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.909\"\n}\n",
+            "RESPONSE": "[1781199270.926][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"6% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.928][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.885\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.934][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.910\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.936][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.910\"\n}\n",
+            "RESPONSE": "[1781199270.942][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"7% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.945][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.886\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.952][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.911\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.954][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.911\"\n}\n",
+            "RESPONSE": "[1781199270.960][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"16% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199270.964][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.887\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.972][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.976][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.888\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199270.987][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.912\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199270.990][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.912\"\n}\n",
+            "RESPONSE": "[1781199270.998][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"4% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199271.001][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.889\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199271.010][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.913\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199271.012][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.913\"\n}\n",
+            "RESPONSE": "[1781199271.020][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"16% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199271.022][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.890\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199271.030][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.914\"\n} ]\n"
+        },
+        {
+            "COMMAND": "[1781199271.032][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.914\"\n}\n",
+            "RESPONSE": "[1781199271.040][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"5% off\"\n"
+        },
+        {
+            "COMMAND": "[1781199271.043][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.891\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199271.050][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199271.053][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.892\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199271.060][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199271.063][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElements {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.BDBB5473BCEA2CC94F70E10DFF4F1A05.e.893\",\n   \"using\": \"xpath\",\n   \"value\": \".//span[contains(text(),'% off')]\"\n}\n",
+            "RESPONSE": "[1781199271.071][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElements [  ]\n"
+        },
+        {
+            "COMMAND": "[1781199271.075][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND Screenshot {\n}\n",
+            "RESPONSE": "[1781199271.181][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE Screenshot \"iVBORw0KGgoAAAANSUhEUgAAB4AAAANKCAIAAADk/MRQAAAQAElEQVR4nOzdCUAUZR8G8HcPWC4XPMALQgEv8MQTM0VNUVPUMrIMM4/KtNLMMr7K7CCyTDuMTLNMzULLxDLRVDQVTzyxVDzBixWR5VzY4/vPDAzLsizLpRzP7/Oj3ZnZmdk533nm3Xfk7V+7ywAAA...\"\n"
+        },
+        {
+            "COMMAND": "[1781199271.203][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com\"\n}\n",
+            "RESPONSE": "[1781199273.108][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1781199273.111][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetUrl {\n}\n",
+            "RESPONSE": "[1781199273.160][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetUrl \"https://www.flipkart.com/\"\n"
+        },
+        {
+            "COMMAND": "[1781199273.165][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//input[@title='Search for Products, Brands and More']\"\n}\n",
+            "RESPONSE": "[1781199273.216][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.990\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199273.271][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.990\"\n}\n",
+            "RESPONSE": "[1781199273.309][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199273.312][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.990\"\n}\n",
+            "RESPONSE": "[1781199273.608][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199273.611][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND TypeElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.990\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
+            "RESPONSE": "[1781199273.673][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1781199273.676][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//input[@value='Coffee Mug']\"\n}\n",
+            "RESPONSE": "[1781199273.694][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.990\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199273.724][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//form[@action='/search']//button[@title='Search for Products, Brands and More']\"\n}\n",
+            "RESPONSE": "[1781199273.741][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.1002\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199273.799][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.1002\"\n}\n",
+            "RESPONSE": "[1781199273.830][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199273.833][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.00D20D7C158323831F04ADB493F83998.e.1002\"\n}\n",
+            "RESPONSE": "[1781199275.340][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199275.343][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(text(),'Showing')]/span[text()='Coffee Mug']\"\n}\n",
+            "RESPONSE": "[1781199275.360][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1260\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199275.375][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(),'4') and contains(text(), '& above')]\"\n}\n",
+            "RESPONSE": "[1781199275.385][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1261\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199275.394][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND IsElementEnabled {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1261\"\n}\n",
+            "RESPONSE": "[1781199275.402][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1781199275.405][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND ClickElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1261\"\n}\n",
+            "RESPONSE": "[1781199275.513][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1781199275.526][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Filters']/ancestor::section//div[contains(text(),'4') and contains(text(), '& above')]\"\n}\n",
+            "RESPONSE": "[1781199275.546][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[text()='Filters']/ancestor::section//div[contains(text(),'4') and contains(text(), '& above')]\"}\n  (Session info: chrome=149.0.7827.53)\n"
+        },
+        {
+            "COMMAND": "[1781199276.062][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Filters']/ancestor::section//div[contains(text(),'4') and contains(text(), '& above')]\"\n}\n",
+            "RESPONSE": "[1781199276.071][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1363\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.083][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@data-id,'MUG')]\"\n}\n",
+            "RESPONSE": "[1781199276.094][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1364\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1365\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1366\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1367\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1368\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1369\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1370\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1371\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1372\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1373\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1374\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1375\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1376\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1377\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1378\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1379\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1380\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1381\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1382\"\n}, \"...\" ]\n"
+        },
+        {
+            "COMMAND": "[1781199276.098][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1364\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.107][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.109][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.114][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.125][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1364\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.134][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.145][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1364\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.155][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.157][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.164][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.169][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1365\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.176][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.178][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.184][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.186][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1365\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.192][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.203][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1365\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.209][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.211][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.217][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.219][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1366\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.226][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.228][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.235][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.238][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1366\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.245][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.255][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1366\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.263][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.265][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.272][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.274][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1367\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.282][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.284][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.292][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.294][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1367\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.301][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.313][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1367\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.319][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.321][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.328][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.329][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1368\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.336][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.338][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.345][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.347][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1368\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.353][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.362][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1368\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.368][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.370][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.376][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.379][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1369\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.385][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.387][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.393][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.395][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1369\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.401][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.409][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1369\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.415][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.417][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.423][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.425][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1370\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.431][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.433][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.440][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.442][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1370\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.450][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.460][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1370\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.466][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.468][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.496][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.499][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1371\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.505][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.507][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.512][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.515][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1371\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.522][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.532][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1371\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.538][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.541][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.546][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.551][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1372\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.562][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.564][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.573][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.575][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1372\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.584][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.598][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1372\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.605][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.607][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.614][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.617][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1373\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.624][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.627][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.635][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.637][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1373\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.644][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.659][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1373\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.667][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.669][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.676][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.679][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1374\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.687][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.690][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.698][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.702][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1374\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.711][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.722][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1374\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.730][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.733][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.742][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.744][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1375\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.751][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.754][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.760][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.762][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1375\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.768][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.777][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1375\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.783][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.785][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.791][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.793][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1376\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.799][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.800][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.806][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.808][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1376\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.814][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.823][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1376\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.829][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.831][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.837][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.839][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1377\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.845][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.847][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.854][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.856][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1377\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.862][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.872][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1377\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.878][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.881][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.888][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.890][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1378\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.897][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.899][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.906][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.908][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1378\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.914][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.924][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1378\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199276.930][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.932][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199276.939][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.941][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1379\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199276.947][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.950][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199276.958][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199276.962][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1379\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199276.980][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199276.992][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1379\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.001][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.003][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.010][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.012][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1380\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.019][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.022][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.029][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.031][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1380\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.040][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.051][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1380\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.059][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.062][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.068][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.070][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1381\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.077][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.079][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.085][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.088][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1381\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.094][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.104][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1381\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.110][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.112][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.119][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.121][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1382\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.127][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.128][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.134][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.136][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1382\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.142][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.151][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1382\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.158][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.159][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.167][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.169][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1383\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.176][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.177][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.183][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.185][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1383\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.192][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.202][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1383\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.210][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.212][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.219][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.221][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1384\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.228][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.230][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.236][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.239][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1384\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.245][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.256][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1384\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.263][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.265][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.271][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.273][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1385\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.279][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.280][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.286][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.288][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1385\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.294][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.303][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1385\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.309][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.310][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.317][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.319][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1386\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.325][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.327][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.334][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.336][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1386\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.342][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.352][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1386\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.358][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.360][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.366][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.368][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1387\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.374][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.376][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.381][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.384][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1387\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.390][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.400][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1387\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.406][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.408][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.413][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.415][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1388\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.421][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.423][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.430][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.433][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1388\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.438][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.447][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1388\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.453][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.454][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.462][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.465][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1389\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.474][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.476][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.483][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.485][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1389\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.494][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.504][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1389\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.513][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.516][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.523][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.525][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1390\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.533][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.536][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.542][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.544][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1390\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.552][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.561][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1390\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.567][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.569][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.575][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.577][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1391\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.583][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.585][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.591][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.593][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1391\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.599][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.607][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1391\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.614][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.615][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.623][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.624][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1392\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.631][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.632][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.639][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.641][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1392\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.647][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.655][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1392\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.663][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.665][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.671][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.672][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1393\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.678][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.679][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.685][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.687][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1393\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.693][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.700][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1393\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.705][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.707][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.714][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.716][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1394\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.721][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.724][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.730][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.732][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1394\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.738][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.747][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1394\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.754][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.756][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.761][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.764][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1395\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.771][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.773][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.778][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.780][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1395\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.788][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.796][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1395\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.803][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.804][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.810][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.812][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1396\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.818][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.820][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.825][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.826][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1396\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.832][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.841][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1396\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.846][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.848][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.854][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.856][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1397\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.862][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.864][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.871][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.873][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1397\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.880][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.888][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1397\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.894][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.896][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.902][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.904][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1398\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.910][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.911][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.917][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.919][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1398\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.925][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.933][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1398\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.939][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.941][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.948][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.950][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1399\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199277.956][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.957][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199277.964][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.966][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1399\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199277.972][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.979][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1399\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199277.986][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199277.988][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199277.994][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199277.996][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1400\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199278.002][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.004][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199278.009][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.011][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1400\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199278.018][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.026][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1400\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199278.032][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.033][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199278.039][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.040][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1401\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199278.048][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.050][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199278.058][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.060][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1401\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199278.067][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.074][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1401\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199278.081][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.083][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199278.089][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.091][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1402\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199278.097][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.099][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199278.105][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.108][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1402\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199278.114][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.124][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1402\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199278.131][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.133][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199278.140][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.142][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1403\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'pIpigb')]\"\n}\n",
+            "RESPONSE": "[1781199278.148][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.150][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1404\"\n}\n",
+            "RESPONSE": "[1781199278.157][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"Glazito Premium Rustic Ceramic for Coffee, Tea & Cozy M...\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.160][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1403\",\n   \"using\": \"xpath\",\n   \"value\": \"//a[contains(@class,'GnxRXv')]\"\n}\n",
+            "RESPONSE": "[1781199278.167][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1405\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.178][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND FindChildElement {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1403\",\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@id,'productRating_')]/following-sibling::span\"\n}\n",
+            "RESPONSE": "[1781199278.185][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE FindChildElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n"
+        },
+        {
+            "COMMAND": "[1781199278.186][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND GetElementText {\n   \"id\": \"f.BCCA1A0AE3BCFFF5ADDD77B586D7D6ED.d.E4C047ED06CAE805AB59E18A2FDF2E8C.e.1406\"\n}\n",
+            "RESPONSE": "[1781199278.194][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE GetElementText \"(10)\"\n"
+        },
+        {
+            "COMMAND": "[1781199278.202][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] COMMAND Screenshot {\n}\n",
+            "RESPONSE": "[1781199278.347][INFO]: [7c169ddd1b2f76729a5611ddb07e61ca] RESPONSE Screenshot \"iVBORw0KGgoAAAANSUhEUgAAB4AAAANKCAIAAADk/MRQAAAQAElEQVR4nOzdCUAU1R8H8LfLwnKJJ+IBkYIXeOKBWClqipqilpFpdpiWpKXm3zIqTTMiy7LSqDQ70Cy0VDQVTUUt8MQTvEAl8ERElnNhj/9v5i3LsizLguAB30+mu7Ozs7Nv3sy8+c7sG1n7/91mA...\"\n"
+        }
+    ]
+}
