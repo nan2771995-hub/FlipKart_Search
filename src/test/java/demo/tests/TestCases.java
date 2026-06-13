@@ -1,19 +1,11 @@
 package tests;
 
 import org.openqa.selenium.By;
-import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.chrome.ChromeDriverService;
-import org.openqa.selenium.chrome.ChromeOptions;
-import org.openqa.selenium.logging.LogType;
-import org.openqa.selenium.logging.LoggingPreferences;
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 import org.testng.Assert;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.logging.Level;
 
 
 import wrappers.Wrappers; 
@@ -23,7 +15,6 @@ import pages.SearchResultsPage;
 import pages.LoginPage;
 import utils.ProductUtils;
 import models.Product;
-import utils.DriverManager;
 
 /**
  * TestNG test suite covering flipkart search scenarios:
@@ -50,9 +41,12 @@ public class TestCases extends BaseTest {
 
         homePage.searchForProduct("Washing Machine");
         searchResultsPage.waitUntilPageLoaded("Washing Machine");
-        searchResultsPage.sortProductsByPopularity("class", "dKeN6y");
-        int countOfProdctsWithRatingGreaterThanOrEqualToFour = searchResultsPage.findCountOfProductsWithRatingGreaterThanOrEqualToFour();
-        System.out.println("Count of products with rating greater than or equal to 4 is: " + countOfProdctsWithRatingGreaterThanOrEqualToFour);
+        searchResultsPage.sortProductsByPopularity();
+        int totalNumberOfProducts = searchResultsPage.findNumberOfProducts();
+        searchResultsPage.filterProductsWithRatingGreaterThanOrEqualToFour();
+        int NumberOfProductsWithRatingGreaterThanOrEqualToFour = searchResultsPage.findNumberOfProducts();
+        int countOfProdctsWithRatingLessThanOrEqualToFour = totalNumberOfProducts - NumberOfProductsWithRatingGreaterThanOrEqualToFour;
+        System.out.println("Count of products with rating less than or equal to 4 is: " + countOfProdctsWithRatingLessThanOrEqualToFour);
         
     }
 
@@ -69,7 +63,8 @@ public class TestCases extends BaseTest {
         Assert.assertTrue(status, "Home page did not load successfully");
         homePage.searchForProduct("iPhone");
         searchResultsPage.waitUntilPageLoaded("iPhone");
-        searchResultsPage.findProductsWithDiscountPercentageGreaterThanOrEqualToSeventeen();
+        searchResultsPage.filterProductsWithDiscountPercentageTenAndMore();
+        searchResultsPage.findProductsWithDiscountPercentageGreaterThanOrEqualToSeventeenFromAllPages();
         
     }
 
@@ -89,37 +84,11 @@ public class TestCases extends BaseTest {
         homePage.searchForProduct("Coffee Mug");
         searchResultsPage.waitUntilPageLoaded("Coffee Mug");
         searchResultsPage.filterProductsWithRatingGreaterThanOrEqualToFour();
-        List<Product> products = searchResultsPage.getListOfCoffeeMugProductsWithTitleImageUrlAndReviewcount();
+        List<Product> products = searchResultsPage.getListOfCoffeeMugProductsWithTitleImageUrlAndReviewcountFromAllPages();
         ProductUtils.sortProductListByReviewCountDescendingOrder(products);
         ProductUtils.printFirstFiveObjectsFromList(products);   
     }
 
      
-    @BeforeTest
-    public void startBrowser()
-    {
-        System.setProperty("java.util.logging.config.file", "logging.properties");
-
-        ChromeOptions options = new ChromeOptions();
-        LoggingPreferences logs = new LoggingPreferences();
-
-        logs.enable(LogType.BROWSER, Level.ALL);
-        logs.enable(LogType.DRIVER, Level.ALL);
-        options.setCapability("goog:loggingPrefs", logs);
-        options.addArguments("--remote-allow-origins=*");
-
-        System.setProperty(ChromeDriverService.CHROME_DRIVER_LOG_PROPERTY, "build/chromedriver.log"); 
-
-        driver = new ChromeDriver(options);
-        DriverManager.setDriver(driver);
-        driver.manage().window().maximize();
-    }
-
-    @AfterTest
-    public void endTest()
-    {
-        driver.close();
-        driver.quit();
-
-    }
+    
 }

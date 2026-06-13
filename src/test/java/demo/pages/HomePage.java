@@ -12,22 +12,13 @@ public class HomePage{
         this.driver=driver;
         this.wrappers = new Wrappers(driver);
     }
+    
     //searchResult page locators
     By searchBar = By.xpath("//form[@action='/search']//input[@title='Search for Products, Brands and More']");
     By searchButton = By.xpath("//form[@action='/search']//button[@title='Search for Products, Brands and More']");
 
     //Dynamic locator template used to verify search input
     String searchBarWithValueXpath = "//form[@action='/search']//input[@value='<productName>']";
-    
-
-    /**
-     * Verifies that the flipkart home page is loaded successfully.
-     */
-    public Boolean confirmPageLoaded(String expectedUrlSubstring){
-        String currentUrl = driver.getCurrentUrl();
-        Boolean isPageLoaded = currentUrl.contains(expectedUrlSubstring);
-        return isPageLoaded;
-    }
 
     /**
      * Searches for the specified product
@@ -40,5 +31,14 @@ public class HomePage{
         wrappers.waitUntilFieldIsVisible(searchBarWithValueElement);
         //click search button
         wrappers.performsafeClick(this.searchButton);
+    }
+
+    /**
+     * Verifies that the flipkart home page is loaded successfully.
+     */
+    public Boolean confirmPageLoaded(String expectedUrlSubstring){
+        String currentUrl = driver.getCurrentUrl();
+        Boolean isPageLoaded = currentUrl.contains(expectedUrlSubstring);
+        return isPageLoaded;
     }
 }

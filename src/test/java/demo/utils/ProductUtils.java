@@ -4,8 +4,7 @@ import java.util.*;
 public class ProductUtils{
     public static void printFirstFiveObjectsFromList(List<Product> products){
         products.stream().limit(5).forEach(product->{
-            System.out.println("Title: "+ product.getTitle());
-            System.out.println("ImageUrl: "+ product.getImageUrl());
+            System.out.println("Title: "+ product.getTitle()+ " " + "ImageUrl: "+ product.getImageUrl());
         });
         }
 

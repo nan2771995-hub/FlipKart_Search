@@ -2,32 +2,48 @@
 <testng-results total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-11T17:34:16Z" name="Test Suite for Buildout" finished-at="2026-06-11T17:34:38Z" duration-ms="22625">
+  <suite started-at="2026-06-13T18:25:43Z" name="Test Suite for Buildout" finished-at="2026-06-13T18:28:22Z" duration-ms="159343">
     <groups>
     </groups>
-    <test started-at="2026-06-11T17:34:16Z" name="Test Cases for Buildout" finished-at="2026-06-11T17:34:38Z" duration-ms="22625">
+    <test started-at="2026-06-13T18:25:43Z" name="Test Cases for Buildout" finished-at="2026-06-13T18:28:22Z" duration-ms="159343">
       <class name="tests.TestCases">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TestCases@34f6515b]" started-at="2026-06-11T23:04:16Z" name="setUp" finished-at="2026-06-11T23:04:16Z" duration-ms="28" status="PASS">
+        <test-method is-config="true" signature="clearScreenshots()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:55:43Z" name="clearScreenshots" finished-at="2026-06-13T23:55:43Z" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearScreenshots -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:55:43Z" name="setUp" finished-at="2026-06-13T23:55:43Z" duration-ms="4" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="startBrowser()[pri:0, instance:tests.TestCases@34f6515b]" started-at="2026-06-11T23:04:16Z" name="startBrowser" finished-at="2026-06-11T23:04:19Z" duration-ms="2911" status="PASS">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:55:43Z" name="startBrowser" finished-at="2026-06-13T23:55:46Z" duration-ms="3431" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- startBrowser -->
-        <test-method signature="testCase01()[pri:0, instance:tests.TestCases@34f6515b]" started-at="2026-06-11T23:04:19Z" name="testCase01" finished-at="2026-06-11T23:04:26Z" duration-ms="7343" status="PASS">
+        <test-method signature="testCase01()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:55:46Z" name="testCase01" finished-at="2026-06-13T23:55:56Z" duration-ms="9528" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase01 -->
-        <test-method signature="testCase02()[pri:0, instance:tests.TestCases@34f6515b]" started-at="2026-06-11T23:04:26Z" name="testCase02" finished-at="2026-06-11T23:04:31Z" duration-ms="4434" status="PASS">
+        <test-method is-config="true" signature="captureLogsOnFailure()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:55:56Z" name="captureLogsOnFailure" finished-at="2026-06-13T23:55:56Z" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureLogsOnFailure -->
+        <test-method signature="testCase02()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:55:56Z" name="testCase02" finished-at="2026-06-13T23:56:07Z" duration-ms="10489" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase02 -->
-        <test-method signature="testCase03()[pri:0, instance:tests.TestCases@34f6515b]" started-at="2026-06-11T23:04:31Z" name="testCase03" finished-at="2026-06-11T23:04:38Z" duration-ms="7001" status="PASS">
+        <test-method is-config="true" signature="captureLogsOnFailure()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:56:07Z" name="captureLogsOnFailure" finished-at="2026-06-13T23:56:07Z" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureLogsOnFailure -->
+        <test-method signature="testCase03()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:56:07Z" name="testCase03" finished-at="2026-06-13T23:58:20Z" duration-ms="132850" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase03 -->
-        <test-method is-config="true" signature="endTest()[pri:0, instance:tests.TestCases@34f6515b]" started-at="2026-06-11T23:04:38Z" name="endTest" finished-at="2026-06-11T23:04:38Z" duration-ms="402" status="PASS">
+        <test-method is-config="true" signature="captureLogsOnFailure()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:58:20Z" name="captureLogsOnFailure" finished-at="2026-06-13T23:58:20Z" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureLogsOnFailure -->
+        <test-method is-config="true" signature="endTest()[pri:0, instance:tests.TestCases@14008db3]" started-at="2026-06-13T23:58:20Z" name="endTest" finished-at="2026-06-13T23:58:22Z" duration-ms="2061" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- endTest -->
